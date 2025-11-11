@@ -1,6 +1,145 @@
-*.i
-*.ii
-*.gpu
-*.ptx
-*.cubin
-*.fatbin
+# ========================
+# PYTHON / TORCH PROJECTS
+# ========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.mamba/
+mamba-env/
+.env
+.conda/
+conda_env/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+
+# Distribution / packaging
+build/
+dist/
+*.egg
+MANIFEST
+*.manifest
+*.spec
+
+# ========================
+# DATA / AUDIO / CHECKPOINTS
+# ========================
+
+# Raw or generated audio data
+data/raw/
+data/wav/
+data/audio/
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Intermediate feature shards
+data/specs/
+*.npz
+*.npy
+
+# Checkpoints and weights
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.h5
+weights/
+checkpoints/
+
+# Model export / tuning artifacts
+*.onnx
+*.trt
+*.bin
+
+# ========================
+# NOTEBOOKS / LOGS / TEMP
+# ========================
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Logs, debug output
+logs/
+wandb/
+tensorboard/
+*.log
+*.out
+*.err
+
+# Temporary runtime files
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ========================
+# GRADIO / WEB APP
+# ========================
+
+# Cache and build files
+app/__pycache__/
+app/.gradio/
+gradio_cache/
+__pycache__/
+
+# Uploads or user content
+uploads/
+recordings/
+user_audio/
+*.webm
+
+# ========================
+# CONFIGS / ENVIRONMENT
+# ========================
+
+# Sensitive env files
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# Local config overrides
+*.local.yaml
+*.local.json
+
+# ========================
+# OS / IDE SPECIFIC
+# ========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VSCode / JetBrains / Jupyter
+.vscode/
+.idea/
+.spyproject/
+.history/
+*.code-workspace
+
+# ========================
+# OPTIONAL: GIT LFS POINTERS
+# ========================
+
+# If you use Git LFS for large weights:
+# *.pt filter=lfs diff=lfs merge=lfs -text
+# *.pkl filter=lfs diff=lfs merge=lfs -text

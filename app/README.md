@@ -21,12 +21,12 @@ cd birdsound-classifier/app /bash
 
 ## 🎧 Using the Interface
 
--Upload or Record a Bird Call
--Click "Upload or record bird song"
--You can choose a .wav, .mp3, or .ogg file or record directly using your microphone
--Click Submit
--Wait a few seconds for inference
--View Results
--The top 3 predicted species will appear
--Each label corresponds to the species name from your dataset.
--Use Clear to upload a new file and repeat the process.
+- Upload or Record a Bird Call
+- Click "Upload or record bird song"
+- You can choose a .wav, .mp3, or .ogg file or record directly using your microphone
+- Click Submit
+- Wait a few seconds for inference
+- View Results
+- The top 3 predicted species will appear
+- Each label corresponds to the species name from your dataset.
+- Use Clear to upload a new file and repeat the process.

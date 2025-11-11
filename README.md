@@ -21,14 +21,48 @@ The system:
 
 ## ⚙️ System Architecture
 
-''' mermaid
-flowchart TD
-    A[Audio Recordings<br>(Xeno-Canto API)] --> B[Preprocessing<br>FFmpeg + Librosa]
-    B --> C[Feature Extraction<br>PCEN Mel-Spectrograms]
-    C --> D1[ResNet-18 CNN<br>(Deep Learning)]
-    C --> D2[Linear-SVM + PCA<br>(Classical ML)]
-    D1 --> E[Model Evaluation<br>F1-Score, Top-3 Accuracy]
-    D2 --> E
-    E --> F[Interactive Web App<br>Gradio Interface]
-'''
+Data Acquisition:
+- Collected from Xeno-Canto using its public API.
+- Filtered for Type: Song, Quality: A, Region: India.
+
+Preprocessing:
+- Converted MP3 → 32 kHz mono WAV using FFmpeg.
+- Split each file into 5-second overlapping windows (stride = 2.5 s).
+
+Feature Extraction:
+- Computed PCEN Mel-spectrograms (n_mels=128), robust to noise and loudness variation.
+- Saved in compressed .npz shards for training.
+
+Model Training:
+- ResNet-18 CNN: fine-tuned for spectrogram classification with SpecAugment.
+- Linear-SVM: used PCA-reduced (128-dim) flattened features.
+
+Evaluation Metrics:
+- Macro F1-Score: overall accuracy across all classes.
+- Top-3 Accuracy: probability of true label being in top-3 predictions.
+
+## 🧰 Tools and Libraries
+Audio Processing:	
+- Librosa
+- SoundFile
+- FFmpeg
+ML/DL Frameworks:
+- PyTorch
+- TorchVision
+- scikit-learn
+Data Handling:
+- NumPy
+- Pandas
+Visualization:
+- Matplotlib
+- Seaborn
+Interface:
+- Gradio
+
+🐦 Dataset Attribution
+
+Recordings sourced from Xeno-Canto,
+licensed under CC-BY-NC 4.0.
+This project was conducted for research and educational purposes.
+Utility	tqdm, requests
 

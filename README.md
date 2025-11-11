@@ -46,18 +46,23 @@ Audio Processing:
 - Librosa
 - SoundFile
 - FFmpeg
+
 ML/DL Frameworks:
 - PyTorch
 - TorchVision
 - scikit-learn
+
 Data Handling:
 - NumPy
 - Pandas
+
 Visualization:
 - Matplotlib
 - Seaborn
+
 Interface:
 - Gradio
+
 Utility:
 - tqdm
 - requests

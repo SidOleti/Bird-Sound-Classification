@@ -58,11 +58,14 @@ Visualization:
 - Seaborn
 Interface:
 - Gradio
+Utility:
+- tqdm
+- requests
 
 ## 🐦 Dataset Attribution
 
 Recordings sourced from Xeno-Canto,
 licensed under CC-BY-NC 4.0.
+
 This project was conducted for research and educational purposes.
-Utility	tqdm, requests
 

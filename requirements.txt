@@ -1,0 +1,14 @@
+torch
+torchvision
+torchaudio
+librosa
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tqdm
+soundfile
+gradio
+requests
+pyarrow

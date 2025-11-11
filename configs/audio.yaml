@@ -1,0 +1,14 @@
+sr: 32000
+n_mels: 128
+n_fft: 1024
+hop_length: 320
+pcen:
+  time_constant: 0.06
+  power: 0.5
+  bias: 2.0
+  gain: 0.98
+window_sec: 5.0
+stride_sec: 2.5
+grade: ["A"]         # XC grades
+country: ["India"]
+type: ["song"]
